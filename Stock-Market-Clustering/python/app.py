@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 import plotly.express as px
-import phatlib as Path
+import pathlib as Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
