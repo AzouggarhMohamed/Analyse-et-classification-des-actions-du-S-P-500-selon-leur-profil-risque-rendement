@@ -1,9 +1,9 @@
 import pandas as pd
 import streamlit as st
 import plotly.express as px
-import pathlib as Path
+import pathlib
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = pathlib.Path(__file__).resolve().parent.parent
 
 st.set_page_config(layout="wide")
 st.title("Clustering d'actions : risque / rendement")
